@@ -1,0 +1,4 @@
+User-Agent: *
+Disallow: 
+
+Sitemap: https://caarewn.github.io/BrQ/sitemap.txt
